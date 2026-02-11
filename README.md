@@ -1,2 +1,16 @@
-# FileEncryptDecrypt
-Developed an AES-powered file encryption system in Java implementing secure key generation, file handling, and password-based authentication. Enables secure storage and decryption of documents across various file types.
+# File Encryption Tool (Java)
+
+AES based file encryption and decryption system.
+
+Features:
+- Encrypt any file
+- Password protected
+- AES algorithm
+- Works for text, image, pdf
+
+Tech Used:
+Java, File Handling, Cryptography
+
+How to Run:
+javac FileEncryptDecrypt.java
+java FileEncryptDecrypt
